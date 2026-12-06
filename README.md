@@ -13,12 +13,17 @@
 
 ## Ce que fait Campus OS
 
-- **Cours et documents** : importe un PDF ou colle ton cours
-- **Résumés, cartes mémoire et quiz** pour réviser
-- **Épreuves et corrections** pour t'entraîner
-- **TD, fiches de TP et formules**
-- **Tuteur** qui répond à tes questions
-- **Stickynotes, cahier, chrono et carnet d'erreurs**
+Importe un PDF ou colle ton cours : Campus OS prépare **tout seul**, **gratuitement et sans IA** :
+
+- **Un résumé** par partie du cours, avec les définitions et les formules à retenir
+- **Des cartes mémoire** (définitions, formules, phrases à compléter)
+- **Un quiz de 10 QCM**, corrigé et expliqué
+- **Des stickynotes** avec exemples et pièges à éviter
+- **La liste des formules** du cours
+- **Une épreuve d'entraînement sur 20**, avec sa correction et un chrono
+- **Des idées de vidéos** YouTube sur chaque partie
+- **Un tuteur** qui retrouve la réponse à tes questions dans ton cours
+- **Un cahier, un carnet d'erreurs** et tes stickynotes personnelles
 
 ## Installer
 
@@ -29,14 +34,16 @@
 
 Pour Windows 10 et 11 (64 bits).
 
-## Activer l'IA (facultatif)
+Astuce : pour de meilleurs résultats, utilise un cours bien rédigé, avec des titres, des définitions (« On appelle… », « … est … ») et des formules (avec « = »).
 
-Les résumés, cartes, quiz, épreuves, corrections, TD, vidéos, le tuteur et les fiches de TP utilisent l'IA Claude.
+## Bonus : encore plus puissant avec l'IA (facultatif)
+
+Tout marche sans IA. Si tu veux aller plus loin, tu peux brancher l'IA Claude : les résumés et les quiz deviennent plus riches, et la correction de TD, la correction d'exercices et la fiche de TP s'activent.
 
 1. Crée une clé sur **[console.anthropic.com](https://console.anthropic.com/settings/keys)** (l'utilisation est payante, sur ton propre compte).
 2. Dans Campus OS, va dans **Paramètres**, puis **Claude (IA)**, colle ta clé et clique sur **Enregistrer la clé**.
 
-Ta clé reste sur ton ordinateur, chiffrée. Sans clé, le cahier, les stickynotes, les formules, le carnet d'erreurs et le chrono fonctionnent quand même.
+Ta clé reste sur ton ordinateur, chiffrée.
 
 ## À propos du créateur
 
