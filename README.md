@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Campus OS</h1>
-<p align="center"><b>Apprends • Révise • Réussis</b><br>Ton espace de révisions, sur ton ordinateur.</p>
+<p align="center"><b>Apprends • Révise • Réussis</b><br>Ton espace de révisions, sur ton ordinateur.<br><sub>Créé par <b>Ibrahim</b>, étudiant en L3 de physique</sub></p>
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇️ Télécharger Campus OS pour Windows</b></a>
@@ -37,3 +37,10 @@ Les résumés, cartes, quiz, épreuves, corrections, TD, vidéos, le tuteur et l
 2. Dans Campus OS, va dans **Paramètres**, puis **Claude (IA)**, colle ta clé et clique sur **Enregistrer la clé**.
 
 Ta clé reste sur ton ordinateur, chiffrée. Sans clé, le cahier, les stickynotes, les formules, le carnet d'erreurs et le chrono fonctionnent quand même.
+
+## À propos du créateur
+
+Je m'appelle **Ibrahim**, je suis étudiant en **L3 de physique**.
+J'ai créé Campus OS pour **aider les étudiants à mieux réviser**.
+
+Une question, une idée ou un problème avec l'application ? Écris-moi : **[ndiayibrahima0670@gmail.com](mailto:ndiayibrahima0670@gmail.com)**
