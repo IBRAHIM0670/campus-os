@@ -34,6 +34,8 @@ Importe un PDF ou colle ton cours : Campus OS prépare **tout seul**, **gratuite
 
 Pour Windows 10 et 11 (64 bits).
 
+**Mises à jour automatiques :** à partir de la version 1.2.0, Campus OS se met à jour tout seul. Il vérifie à chaque ouverture s'il existe une nouvelle version et te propose de redémarrer. Tes cours sont gardés. (Si tu as la 1.0.0 ou la 1.1.0, installe la dernière version une fois à la main.)
+
 Astuce : pour de meilleurs résultats, utilise un cours bien rédigé, avec des titres, des définitions (« On appelle… », « … est … ») et des formules (avec « = »).
 
 ## Bonus : encore plus puissant avec l'IA (facultatif)
